@@ -1,6 +1,6 @@
-package Aplicacao;
+package Exercicio_01.Aplicacao;
 
-import Entidades.produto;
+import Exercicio_01.Aplicacao.Entidades.produto;
 
 import java.util.Scanner;
 

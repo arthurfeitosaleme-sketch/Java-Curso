@@ -1,4 +1,4 @@
-package Entidades;
+package Exercicio_01.Aplicacao.Entidades;
 
 public class produto {
     public String nome;
